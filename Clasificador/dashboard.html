@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -65,7 +65,6 @@
             height: 24px;
         }
 
-        /* Motor Control */
         .motor-control {
             display: flex;
             align-items: center;
@@ -139,7 +138,6 @@
             font-size: 16px;
         }
 
-        /* Three Column Layout */
         .three-columns {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -147,7 +145,6 @@
             margin-bottom: 20px;
         }
 
-        /* Size Classification */
         .size-info {
             display: flex;
             justify-content: space-between;
@@ -205,7 +202,6 @@
             color: #00d4ff;
         }
 
-        /* Color Sensor */
         .color-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -274,7 +270,6 @@
             font-weight: 600;
         }
 
-        /* Diversion Servo */
         .servo-display {
             text-align: center;
             margin-bottom: 20px;
@@ -299,7 +294,6 @@
             font-weight: 600;
         }
 
-        /* Classification Log */
         .log-table {
             width: 100%;
             border-collapse: collapse;
@@ -340,7 +334,6 @@
         <input type="text" class="translate-input" placeholder="Google Translate">
     </div>
 
-    <!-- Motor Control -->
     <div class="card">
         <div class="card-title">
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -365,9 +358,7 @@
         </div>
     </div>
 
-    <!-- Three Columns -->
     <div class="three-columns">
-        <!-- Size Classification -->
         <div class="card">
             <div class="card-title">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -383,7 +374,7 @@
             <div class="classification-grid">
                 <div class="classification-item">
                     <div class="classification-label">Classification</div>
-                    <div class="classification-value ninguno">NINGUNO</div>
+                    <div class="classification-value ninguno">NONE</div>
                 </div>
                 <div class="classification-item">
                     <div class="classification-label">Action</div>
@@ -392,7 +383,6 @@
             </div>
         </div>
 
-        <!-- Color Sensor -->
         <div class="card">
             <div class="card-title">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -428,7 +418,6 @@
             </div>
         </div>
 
-        <!-- Diversion Servo -->
         <div class="card">
             <div class="card-title">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -445,7 +434,6 @@
         </div>
     </div>
 
-    <!-- Classification Log -->
     <div class="card">
         <div class="card-title">
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -476,7 +464,6 @@
     </div>
 
     <script>
-        // Speed Slider
         const speedSlider = document.getElementById('speedSlider');
         const speedValue = document.getElementById('speedValue');
 
@@ -484,7 +471,6 @@
             speedValue.textContent = e.target.value;
         });
 
-        // Toggle Direction
         const toggleBtn = document.querySelector('.toggle-btn');
         const directionStatus = document.querySelector('.direction-status');
         let isForward = true;
@@ -495,9 +481,7 @@
             directionStatus.style.color = isForward ? '#00ff88' : '#ff8800';
         });
 
-        // Simulate data updates (for demo purposes)
         function simulateData() {
-            // This is where you would connect to your Arduino via Serial/WebSocket
             console.log('Dashboard ready for Arduino connection');
         }
 
